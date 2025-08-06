@@ -1,0 +1,18 @@
+
+
+.new{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+
+.two{
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    column-gap: 4px;
+}
+.three{
+    padding-left: 300px ;
+}
